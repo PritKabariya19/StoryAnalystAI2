@@ -1,0 +1,217 @@
+/* ===================== Navbar Styles ===================== */
+.navbar {
+    background-color: #1f1f1f; /* dark background */
+    color: #e5e7eb; /* light text */
+    height: 4rem; /* h-16 */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 100%; /* max-w-7xl */
+    margin: 0 auto;
+    padding: 0 1rem;
+    border-bottom: 1px solid #374151;
+    position: sticky;
+    top: 0;
+    z-index: 50;
+}
+
+.navbar-logo h1 {
+    font-size: 1.5rem; /* text-2xl */
+    font-weight: 700;
+}
+
+.navbar-logo span {
+    color: #f83002;
+}
+
+.navbar-links {
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+}
+
+.navbar-links ul {
+    display: flex;
+    align-items: center;
+    gap: 1.25rem; /* gap-5 */
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.navbar-links ul li a {
+    font-weight: 500;
+    color: #e5e7eb;
+    transition: color 0.2s;
+}
+
+.navbar-links ul li a:hover {
+    color: #6a38c2;
+}
+
+.navbar-buttons {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.navbar-buttons .btn-outline {
+    border: 1px solid #6a38c2;
+    color: #e5e7eb;
+    background-color: transparent;
+    padding: 0.5rem 1rem;
+    border-radius: 0.375rem;
+    font-weight: 500;
+    transition: all 0.2s;
+}
+
+.navbar-buttons .btn-outline:hover {
+    background-color: #6a38c2;
+    color: #ffffff;
+}
+
+.navbar-buttons .btn-primary {
+    background-color: #6a38c2;
+    color: #ffffff;
+    padding: 0.5rem 1rem;
+    border-radius: 0.375rem;
+    font-weight: 500;
+    transition: all 0.2s;
+}
+
+.navbar-buttons .btn-primary:hover {
+    background-color: #5f32ad;
+}
+
+/* ===================== Avatar / Popover ===================== */
+.navbar-avatar {
+    position: relative;
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: 50%;
+    overflow: hidden;
+    cursor: pointer;
+    border: 2px solid #4b5563;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.navbar-avatar:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.6);
+}
+
+.popover-content {
+    background-color: #1f1f1f;
+    border: 1px solid #374151;
+    border-radius: 0.5rem;
+    padding: 1rem;
+    color: #e5e7eb;
+    width: 20rem;
+}
+
+.popover-content .avatar-section {
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+    margin-bottom: 0.5rem;
+}
+
+.popover-content .avatar-section h4 {
+    font-weight: 500;
+    margin: 0;
+}
+
+.popover-content .avatar-section p {
+    font-size: 0.875rem;
+    color: #9ca3af;
+    margin: 0;
+}
+
+.popover-content .popover-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    margin-top: 0.5rem;
+}
+
+.popover-content .popover-actions button {
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+    font-weight: 500;
+    color: #e5e7eb;
+    background: none;
+    border: none;
+    padding: 0.25rem 0;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+.popover-content .popover-actions button:hover {
+    color: #6a38c2;
+}
+
+
+/* -----------------Footer - Light Theme----------------- */
+.footer {
+    background-color: #f9fafb;
+    color: #1f2937;
+    border-top: 1px solid #e5e7eb;
+    padding: 2rem 0;
+    font-family: 'Inter', Arial, sans-serif;
+}
+
+.footer-container {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+.footer-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+
+@media(min-width: 768px) {
+    .footer-content {
+        flex-direction: row;
+    }
+}
+
+.footer-logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.footer-logo .highlight {
+    color: #3b82f6;
+}
+
+.footer-text {
+    font-size: 0.875rem;
+    margin-top: 0.25rem;
+    color: #6b7280;
+}
+
+.footer-social {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+@media(min-width: 768px) {
+    .footer-social {
+        margin-top: 0;
+    }
+}
+
+.footer-social-icon {
+    color: #1f2937;
+    transition: color 0.3s;
+}
+
+.footer-social-icon:hover {
+    color: #3b82f6;
+}
